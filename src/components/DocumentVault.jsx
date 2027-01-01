@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { 
   FileText, Music, Image as ImageIcon, Code, Upload, Trash2, 
-  Sparkles, CheckCircle2, Search, Filter, Plus, ArrowRight, Eye, Tag, FileCheck
+  Sparkles, Search, Eye
 } from 'lucide-react';
 
 export default function DocumentVault({ documents, onSelectDoc, onAddDocument, onDeleteDocument }) {

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, Pause, Volume2, Mic, Sparkles, FileText, CheckCircle2, RotateCcw, Copy, Share2 } from 'lucide-react';
+import { Play, Pause, Volume2, Mic, Sparkles, FileText, CheckCircle2, RotateCcw, Copy } from 'lucide-react';
 
 export default function AudioStudio({ activeDoc }) {
   const [isPlaying, setIsPlaying] = useState(false);

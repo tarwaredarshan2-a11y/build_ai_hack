@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Network, Plus, Info, RefreshCw, ZoomIn, ZoomOut, Layers, Sparkles } from 'lucide-react';
+import { Network, Info, Sparkles } from 'lucide-react';
 
 export default function KnowledgeGraph({ nodes, edges, onSelectNode }) {
   const [selectedNode, setSelectedNode] = useState(nodes[0]);
