@@ -50,6 +50,7 @@ npm run build
 ```
 
 There is currently no automated test script. The project has no server-side setup or environment variables.
+GitHub Actions runs the lint and build checks on pull requests and pushes to `main`.
 
 ## License
 
