@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { 
-  Trophy, Sparkles, Copy, CheckCircle2, Rocket, Share2, 
-  Lightbulb, ExternalLink, Code2, Users, Star, Award
+  Trophy, Copy, CheckCircle2, Rocket, Code2, Star, Award
 } from 'lucide-react';
 
 export default function HackathonSubmission({ documents, graphNodes }) {

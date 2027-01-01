@@ -1,9 +1,7 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState } from 'react';
 import { 
   FolderKanban, MessageSquare, Network, Mic, Sparkles, 
-  Search, Bell, Settings, User, Shield, HelpCircle, ChevronRight,
-  ExternalLink, Moon, Zap, Database, Share2, Plus, Download, Check,
-  BarChart2, FileText, Cpu, Compass, Sliders, Activity, HardDrive, Lock
+  Bell, Settings, Shield, Download, Activity
 } from 'lucide-react';
 
 import DocumentVault from './components/DocumentVault';
@@ -22,7 +20,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('vault');
   const [documents, setDocuments] = useState(INITIAL_DOCUMENTS);
   const [nodes, setNodes] = useState(INITIAL_GRAPH_NODES);
-  const [edges, setEdges] = useState(INITIAL_GRAPH_EDGES);
+  const edges = INITIAL_GRAPH_EDGES;
   const [messages, setMessages] = useState(INITIAL_CHAT_MESSAGES);
   const [activeDoc, setActiveDoc] = useState(null); 
   
